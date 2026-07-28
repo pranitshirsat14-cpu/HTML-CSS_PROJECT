@@ -1,0 +1,113 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.navbar-brand {
+    font-size: large;
+    color: red;
+}
+
+.navbar-brand :hover {
+    color: blue;
+}
+
+.nav-link {
+    margin-right: 10px;
+    margin-left: 10px;
+    color: brown;
+    font-family: "Kaushan Script", cursive;
+    text-transform: lowercase;
+}
+
+.nav-link :hover{
+    color: aqua;
+}
+
+.search {
+    height: 40px;
+    width: 80%;
+    border-radius: 50px;
+    outline: navy;
+    margin-right: -35px;
+    font-family: "Kaushan Script", cursive;
+    border: 2px solid red;
+    
+}
+
+.btn0{
+    height: 40px;
+    width: 40px;
+    outline: navy;
+    border: none;
+    background-color: bisque;
+    font-weight: 700;
+    border-radius: 60px;
+}
+
+.main {
+
+    background: url(./close-up-delicious-pizza.jpg);
+    background-size: cover;
+    height: 100vh;
+    background-position: 50% 50%;
+    width: 100%;
+}
+.main h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    font-family: "Kaushan Script", cursive;
+}
+.btn1{
+    height: 45px;
+    width: 35%;
+    border: none;
+    outline: none;
+    background-color: rgb(243, 137, 7);
+    color: rgb(230, 16, 16);
+    font-weight: 700;
+    border-radius: 70px;
+}
+.card{
+    width: 200px;
+    overflow: hidden;
+    
+}
+.card img {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+}
+.h5 {
+    color: rgb(7, 89, 231);
+    font-family: "Kaushan Script", cursive;
+
+}
+.pt-5{
+    color: rgb(3, 69, 47);
+}
+.navbar {
+    background-color: #27a5ee;
+    color: aquamarine;
+    font-family: "Kaushan Script", cursive;
+}
+.logo {
+    height: 70px;
+    width: -60px;
+    object-fit: contain;
+    
+}
+.navbar {
+    position: fixed;
+    width: 100%;
+}
+.pt-5 {
+    color: rgb(236, 9, 225);
+}
+
+.card :hover {
+
+    color: red;
+    
+}
